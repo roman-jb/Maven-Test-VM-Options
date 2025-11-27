@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <echo message="Maven JVM Arguments: --add-opens java.base/jdk.internal.loader=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.base/sun.security.util=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED" />
+    <echo message="Java Version: 21" />
+    <echo message="Java Home: C:\idea\JDKs\jdk-21" />
+  </target>
+</project>
